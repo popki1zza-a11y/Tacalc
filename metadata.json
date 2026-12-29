@@ -1,0 +1,6 @@
+{
+  "name": "TaCalc",
+  "description": "Esports gaming calculator for Android with milestone voice celebrations above 99 and 100.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
